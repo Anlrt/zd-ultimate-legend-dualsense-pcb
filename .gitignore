@@ -1,0 +1,7 @@
+# Local KiCad state and editor lock files
+*.kicad_prl
+~*.lck
+*-backups/
+*.kicad_sch-bak
+*.kicad_pcb-bak
+fp-info-cache
