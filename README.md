@@ -1,20 +1,31 @@
 # ZD Ultimate Legend DualSense stick PCB
 
-Single-sided KiCad PCB for mounting a DualSense-pinout stick in the stock ZD Ultimate Legend module housing. The PCB replaces the board inside the removable module and mates with the controller's eight pogo pins.
+Single-sided KiCad PCB for mounting a DualSense-pinout stick in a ZD Ultimate Legend module housing. The PCB replaces the board inside the removable module and mates with the controller's eight pogo pins.
 
-<img src="docs/pcb-copper.png" alt="Copper side of the revision B PCB, showing the pogo pads and three housing notches" width="420">
+## Choose a board
+
+Both revision B boards are 26 mm in diameter and 1 mm thick. They share the same pinout and routing. Choose the manufacturing archive that matches your housing.
+
+| Housing | KiCad project | Gerber and drill files |
+| --- | --- | --- |
+| Stock, three notches | [Stock](Standard-Shape/ZD-UL-DualSense.kicad_pro) | [Stock ZIP](Standard-Shape/ZD-UL-DualSense-Gerber.zip) |
+| Custom, four diagonal posts | [4P](Four-Post/ZD-UL-DualSense-4P.kicad_pro) | [4P ZIP](Four-Post/ZD-UL-DualSense-4P-Gerber.zip) |
+
+The [4P fit guide](Four-Post/README.md) covers post spacing, screw clearance and the separate SOLIDWORKS part. The stock board is shown on the left and the 4P board on the right.
+
+<img src="Standard-Shape/docs/pcb-copper.png" alt="Stock board with three notches" width="43%"> <img src="Four-Post/docs/pcb-copper.png" alt="4P board with four diagonal notches" width="43%">
 
 **Revision B is a prototype.** KiCad ERC and DRC pass. Physical fit and operation in the controller have yet to be verified on a manufactured board.
 
 ## KiCad files
 
-Open [ZD-UL-DualSense.kicad_pro](ZD-UL-DualSense.kicad_pro) in KiCad 10. The project includes the schematic, PCB layout, design rules, and local symbol and footprint libraries.
+Open the project for your housing in KiCad 10. Each folder contains its own schematic, PCB layout, design rules and manufacturing archive. Keep both folders inside the repository so KiCad can find the shared ZD_UL.kicad_sym and ZD_UL.pretty libraries at the root.
 
 ![Schematic showing the eight pogo pads, the two stick axes, and the click switch](docs/schematic.png)
 
-## Fabrication
+## Stock board fabrication
 
-[Download the revision B Gerber and drill archive](ZD-UL-DualSense-Gerber.zip).
+[Download the revision B Gerber and drill archive](Standard-Shape/ZD-UL-DualSense-Gerber.zip).
 
 | Parameter | Specification |
 | --- | --- |
