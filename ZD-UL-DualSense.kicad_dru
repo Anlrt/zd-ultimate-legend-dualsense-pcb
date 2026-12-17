@@ -4,3 +4,4 @@
 (rule "Copper to routed edge" (constraint edge_clearance (min 0.25mm)))
 (rule "Single-sided copper" (condition "A.Type == 'Track' && A.Layer != 'F.Cu'") (constraint disallow track))
 (rule "No vias" (constraint disallow via))
+(rule "Ground pour clearance" (condition "A.Type == 'Zone' || B.Type == 'Zone'") (constraint clearance (min 0.30mm)))

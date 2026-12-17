@@ -20,7 +20,9 @@ Open [ZD-UL-DualSense.kicad_pro](ZD-UL-DualSense.kicad_pro) in KiCad 10. The pro
 | --- | --- |
 | Substrate | Single-sided FR-4, 1.00 mm nominal, 35 µm copper |
 | Outline | Ø26.00 mm, three open mounting notches |
-| Trace width and specified minimum clearance | 0.28 mm and 0.20 mm |
+| Track widths | 0.28 mm signals and switch, 0.40 mm supply |
+| Minimum clearance | 0.20 mm between nets, 0.30 mm from the GND pour to other nets, 0.25 mm copper to edge |
+| Ground | One connected F.Cu pour, 0.40 mm minimum fill width, 0.40 mm thermal spokes on soldered pads, solid connection to J1.8 |
 | Through holes | 10 × Ø1.35 mm and 4 × Ø1.80 mm, all unplated |
 | Copper | On the pogo-contact side, with zero vias and wire jumpers |
 | Finish | Chemical tin on exposed copper |
