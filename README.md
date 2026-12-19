@@ -37,9 +37,15 @@ Open the project for your housing in KiCad 10. Each folder contains its own sche
 | Through holes | 10 × Ø1.35 mm and 4 × Ø1.80 mm, all unplated |
 | Copper | On the pogo-contact side, with zero vias and wire jumpers |
 | Finish | Chemical tin on exposed copper |
-| Mask and legend | Mask on the copper side with pogo and inscription openings. Silkscreen is optional. |
+| Mask and legend | Copper-side mask with exposed contacts. White silkscreen for the pin labels, frame, board name, revision and signature. |
 
 The mechanical outline comes from Anlrt's caliper measurements of the stock PCB. The opposing notches are each 2.75 mm wide, with 21.30 mm measured between their bottoms. The third notch is 3.00 mm wide, with 23.45 mm measured from its bottom to the opposite board edge. The opposing notches are modeled symmetrically.
+
+## Reading the legend
+
+The rectangular frame marks the eight pogo contacts. Read the upper labels left to right with the dot at the upper right. GND is ground, VCC is sensor power, X and Y are the two axis signals, SW is the click switch, and NC marks unused contacts. The signature is printed in ink over the mask.
+
+Confirm that the fabricator can print 0.57 mm text with 0.125 mm strokes. The narrowest gap between the frame and a mask opening is 0.125 mm.
 
 ## Assembly
 

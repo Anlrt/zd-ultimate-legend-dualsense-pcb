@@ -9,9 +9,11 @@ Open [the 4P project](ZD-UL-DualSense-4P.kicad_pro) in KiCad 10. Keep the parent
 ## Mechanical fit
 
 - Single-sided FR-4, 26.00 mm diameter, 1.00 mm finished thickness, 35 µm copper. The nominal housing recess and board diameters match. Check the first article for fit.
-- Four radial U-shaped notches at 45°, 135°, 225° and 315°. Each is 3.20 mm wide with a 1.60 mm end radius. The arc centers sit on a 23.00 mm pitch circle, matching the post axes in Bottom housing.SLDPRT.
-- Nominal clearance for 3.00 mm posts is 0.10 mm per side. The closest exposed copper is about 0.35 mm from a centered 4.00 mm screw head.
+- Four radial U-shaped notches at 45°, 135°, 225° and 315°. Each is 3.575 mm wide with a 1.7875 mm end radius. The arc centers sit on a 24.375 mm pitch circle, matching the post axes in Bottom housing.SLDPRT.
+- Nominal clearance for 3.375 mm posts is 0.10 mm per side. The closest exposed copper is about 1.01 mm from a centered 4.00 mm screw head.
 - Align the long side of the pogo array with the long side of the housing window. Check orientation before assembly. The four notches are symmetric.
+
+See the [pin labels and silkscreen requirements](../README.md#reading-the-legend).
 
 ## SOLIDWORKS fit check
 
